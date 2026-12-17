@@ -1,0 +1,121 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b0d12">
+  <title>NOVA TASK | Smart Productivity</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="app-container">
+
+    <aside class="sidebar">
+      <div class="logo">
+        <span class="logo-icon">✦</span>
+        <span>NOVA<span class="accent">TASK</span></span>
+      </div>
+
+      <nav>
+        <p class="nav-label">WORKSPACE</p>
+        <a href="#" class="nav-link active">▦ Dashboard</a>
+        <a href="#" class="nav-link">◷ My Tasks</a>
+        <a href="#" class="nav-link">☆ Important</a>
+        <a href="#" class="nav-link">✓ Completed</a>
+
+        <p class="nav-label projects-label">MANAGEMENT</p>
+        <a href="#" class="nav-link">▣ Projects</a>
+        <a href="#" class="nav-link">⚙ Settings</a>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="profile-avatar">N</div>
+        <div>
+          <strong>Nova User</strong>
+          <small>Personal Workspace</small>
+        </div>
+      </div>
+    </aside>
+
+    <main class="main-content">
+
+      <header class="topbar">
+        <div>
+          <p class="welcome">WELCOME BACK</p>
+          <h1>Your productivity hub.</h1>
+        </div>
+        <div class="top-actions">
+          <span class="status-dot"></span>
+          <span>Online</span>
+        </div>
+      </header>
+
+      <section class="hero">
+        <div>
+          <p class="hero-label">YOUR DAILY OVERVIEW</p>
+          <h2>Make today<br>count.</h2>
+          <p>Organize your priorities. Focus on what matters.</p>
+        </div>
+        <div class="hero-symbol">✦</div>
+      </section>
+
+      <section class="stats-grid">
+        <div class="stat-card">
+          <span class="stat-icon">▦</span>
+          <p>Total Tasks</p>
+          <h3 id="totalTasks">0</h3>
+        </div>
+
+        <div class="stat-card">
+          <span class="stat-icon">◷</span>
+          <p>In Progress</p>
+          <h3 id="activeTasks">0</h3>
+        </div>
+
+        <div class="stat-card">
+          <span class="stat-icon">✓</span>
+          <p>Completed</p>
+          <h3 id="completedTasks">0</h3>
+        </div>
+      </section>
+
+      <section class="task-section">
+        <div class="section-heading">
+          <div>
+            <p class="section-label">TASK MANAGEMENT</p>
+            <h2>My Tasks</h2>
+          </div>
+          <button id="addTaskBtn" class="add-button">+ New Task</button>
+        </div>
+
+        <form id="taskForm" class="task-form">
+          <input
+            type="text"
+            id="taskInput"
+            placeholder="What needs to be done?"
+            required
+          >
+          <button type="submit">Add</button>
+        </form>
+
+        <div id="taskList" class="task-list">
+          <div class="empty-state">
+            <span>✦</span>
+            <h3>Your space is ready.</h3>
+            <p>Add your first task and start being productive.</p>
+          </div>
+        </div>
+      </section>
+
+      <footer>
+        <p>© 2026 NOVA TASK. Built for better productivity.</p>
+      </footer>
+
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
